@@ -1,0 +1,3 @@
+# URL-urile publicatiilor; inlocuiti/completati cu sitemap-uri sau exportul complet din DB.
+https://biblioteca-digitala.ro/?pub=9939-principii-si-tehnici-de-imunologie
+https://biblioteca-digitala.ro/reviste/carte/universitatea-bucuresti/dl.asp?filename=Manolache_HISTOLOGIA-ORGANELOR_vol-I_2002.pd
